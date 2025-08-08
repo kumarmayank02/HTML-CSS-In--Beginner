@@ -1,0 +1,53 @@
+#container {
+    height: 200px;
+    width: 100%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap:wrap;
+}
+
+h1 {
+    text-align: center;
+}
+
+.V {
+    background-color: violet;
+}
+
+.R {
+    background-color: red;
+}
+
+.G {
+    background-color: green;
+}
+
+.B {
+    background-color: blue;
+}
+
+.W {
+    background-color: white;
+}
+
+.Y {
+    background-color: yellow;
+}
+
+.P {
+    background-color: purple;
+}
+
+#container div {
+    width: 200px;
+    height: 100px;
+    color: white;
+    text-align: center;
+    border: 1px solid black;
+
+
+}
